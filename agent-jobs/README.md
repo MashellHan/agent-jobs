@@ -1,5 +1,7 @@
 # agent-jobs
 
+English | [简体中文](./README.zh-CN.md)
+
 TUI dashboard to monitor and manage background services created by AI coding agents.
 
 Designed for developers who use AI coding assistants (Claude Code, Cursor, Copilot, OpenClaw) — these tools frequently spin up background processes, cron tasks, and system services that are easy to lose track of. `agent-jobs` provides a single pane of glass to see everything running, where it came from, and control it.
